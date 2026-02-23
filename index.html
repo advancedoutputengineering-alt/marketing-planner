@@ -8,533 +8,300 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<div id="app">
 
-<!-- HERO -->
 <div class="hero">
-  <h1>Marketing <span>Strategy</span> Planner</h1>
-  <p>A structured planning hub for your team to define audiences, set goals, choose channels, and build an actionable course of action.</p>
+<h1>Marketing <span>Strategy</span> Planner</h1>
+<p>A structured planning hub for your team to define audiences, set goals, choose channels, and build an actionable course of action.</p>
 </div>
 
-<!-- TABS -->
 <div class="tab-bar" id="tabBar">
-  <button class="active" data-tab="overview">Overview</button>
-  <button data-tab="audience">Audience</button>
-  <button data-tab="goals">Goals & KPIs</button>
-  <button data-tab="channels">Channels</button>
-  <button data-tab="strategy">Strategy</button>
-  <button data-tab="action">Action Plan</button>
-  <button data-tab="resources">Resources</button>
+<button class="active" data-tab="overview">Overview</button>
+<button data-tab="audience">Audience</button>
+<button data-tab="goals">Goals &amp; KPIs</button>
+<button data-tab="channels">Channels</button>
+<button data-tab="strategy">Strategy</button>
+<button data-tab="action">Action Plan</button>
+<button data-tab="resources">Resources</button>
 </div>
 
 <main>
 
-<!-- ================================ OVERVIEW ================================ -->
+<!-- ── OVERVIEW ── -->
 <div class="section active" id="overview">
-  <div class="section-header">
-    <div class="tag">Start Here</div>
-    <h2>Strategic Foundation</h2>
-    <p>Begin by defining your business context, market type, and high-level positioning. This grounds every decision that follows.</p>
-  </div>
-
-  <div class="worksheet">
-    <h3>Business & Market Context</h3>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Company / Brand Name</label>
-        <input type="text" id="companyName" placeholder="e.g. Acme Corp">
-      </div>
-      <div class="field-group">
-        <label>Industry / Sector</label>
-        <input type="text" id="industry" placeholder="e.g. SaaS, Retail, Healthcare">
-      </div>
-    </div>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Market Type</label>
-        <select id="marketType">
-          <option value="">— Select —</option>
-          <option>B2B (Business-to-Business)</option>
-          <option>B2C (Business-to-Consumer)</option>
-          <option>D2C (Direct-to-Consumer)</option>
-          <option>B2B2C (Hybrid)</option>
-          <option>Marketplace / Platform</option>
-          <option>Non-Profit / Government</option>
-        </select>
-      </div>
-      <div class="field-group">
-        <label>Geographic Scope</label>
-        <select id="geoScope">
-          <option value="">— Select —</option>
-          <option>Local / City-Level</option>
-          <option>Regional / State-Level</option>
-          <option>National</option>
-          <option>International / Multi-Market</option>
-          <option>Global</option>
-        </select>
-      </div>
-    </div>
-    <div class="field-group">
-      <label>Unique Selling Proposition (USP)</label>
-      <textarea id="usp" placeholder="What makes you different? Why should customers choose you over competitors?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Primary Competitors (top 3-5)</label>
-      <textarea id="competitors" placeholder="List key competitors and a short note on their positioning"></textarea>
-    </div>
-  </div>
-
-  <div class="worksheet">
-    <h3>SWOT Snapshot</h3>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Strengths</label>
-        <textarea id="strengths" placeholder="Internal advantages..."></textarea>
-      </div>
-      <div class="field-group">
-        <label>Weaknesses</label>
-        <textarea id="weaknesses" placeholder="Internal limitations..."></textarea>
-      </div>
-    </div>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Opportunities</label>
-        <textarea id="opportunities" placeholder="External factors to leverage..."></textarea>
-      </div>
-      <div class="field-group">
-        <label>Threats</label>
-        <textarea id="threats" placeholder="External risks to plan for..."></textarea>
-      </div>
-    </div>
-  </div>
-
-  <div class="tip-box">
-    <strong>Recommended Framework:</strong> Use the <em>SOSTAC</em> model (Situation &rarr; Objectives &rarr; Strategy &rarr; Tactics &rarr; Action &rarr; Control) as a backbone. This planner follows that flow across tabs.
-  </div>
+<div class="section-header">
+<div class="tag">Start Here</div>
+<h2>Strategic Foundation</h2>
+<p>Begin by defining your business context, market type, and high-level positioning. This grounds every decision that follows.</p>
 </div>
 
-<!-- ================================ AUDIENCE ================================ -->
+<div class="worksheet">
+<h3>Business &amp; Market Context</h3>
+<div class="two-col">
+<div class="field-group"><label>Company / Brand Name</label><input type="text" id="companyName" placeholder="e.g. Acme Corp"></div>
+<div class="field-group"><label>Industry / Sector</label><input type="text" id="industry" placeholder="e.g. SaaS, Retail, Healthcare"></div>
+</div>
+<div class="two-col">
+<div class="field-group"><label>Market Type</label><select id="marketType"><option value="">— Select —</option><option>B2B (Business-to-Business)</option><option>B2C (Business-to-Consumer)</option><option>D2C (Direct-to-Consumer)</option><option>B2B2C (Hybrid)</option><option>Marketplace / Platform</option><option>Non-Profit / Government</option></select></div>
+<div class="field-group"><label>Geographic Scope</label><select id="geoScope"><option value="">— Select —</option><option>Local / City-Level</option><option>Regional / State-Level</option><option>National</option><option>International / Multi-Market</option><option>Global</option></select></div>
+</div>
+<div class="field-group"><label>Unique Selling Proposition (USP)</label><textarea id="usp" placeholder="What makes you different? Why should customers choose you over competitors?"></textarea></div>
+<div class="field-group"><label>Primary Competitors (top 3–5)</label><textarea id="competitors" placeholder="List key competitors and a short note on their positioning"></textarea></div>
+</div>
+
+<div class="worksheet">
+<h3>SWOT Snapshot</h3>
+<div class="two-col">
+<div class="field-group"><label>Strengths</label><textarea id="strengths" placeholder="Internal advantages..."></textarea></div>
+<div class="field-group"><label>Weaknesses</label><textarea id="weaknesses" placeholder="Internal limitations..."></textarea></div>
+</div>
+<div class="two-col">
+<div class="field-group"><label>Opportunities</label><textarea id="opportunities" placeholder="External factors to leverage..."></textarea></div>
+<div class="field-group"><label>Threats</label><textarea id="threats" placeholder="External risks to plan for..."></textarea></div>
+</div>
+</div>
+
+<div class="tip-box"><strong>Recommended Framework:</strong> Use the <em>SOSTAC</em> model (Situation → Objectives → Strategy → Tactics → Action → Control) as a backbone. This planner follows that flow across tabs.</div>
+</div>
+
+<!-- ── AUDIENCE ── -->
 <div class="section" id="audience">
-  <div class="section-header">
-    <div class="tag">Step 2</div>
-    <h2>Target Audience & Demographics</h2>
-    <p>Define who you're reaching. Great marketing starts with deep understanding of the people you serve.</p>
-  </div>
-
-  <div class="worksheet">
-    <h3>Primary Audience Persona</h3>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Persona Name / Label</label>
-        <input type="text" id="personaName" placeholder="e.g. 'Budget-Conscious Becky'">
-      </div>
-      <div class="field-group">
-        <label>Age Range</label>
-        <input type="text" id="ageRange" placeholder="e.g. 28-42">
-      </div>
-    </div>
-    <div class="three-col">
-      <div class="field-group">
-        <label>Gender</label>
-        <input type="text" id="gender" placeholder="e.g. All / Female / Male">
-      </div>
-      <div class="field-group">
-        <label>Income Level</label>
-        <input type="text" id="income" placeholder="e.g. $50K-$90K">
-      </div>
-      <div class="field-group">
-        <label>Education</label>
-        <input type="text" id="education" placeholder="e.g. College-educated">
-      </div>
-    </div>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Location / Geography</label>
-        <input type="text" id="location" placeholder="e.g. Urban, Pacific Northwest">
-      </div>
-      <div class="field-group">
-        <label>Job Title / Role</label>
-        <input type="text" id="jobTitle" placeholder="e.g. Marketing Manager, Small Biz Owner">
-      </div>
-    </div>
-    <div class="field-group">
-      <label>Pain Points & Needs</label>
-      <textarea id="painPoints" placeholder="What problems do they face? What are they looking for?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Values & Motivations</label>
-      <textarea id="values" placeholder="What drives their decisions? What do they care about?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Where They Spend Time Online</label>
-      <textarea id="onlinePresence" placeholder="Platforms, communities, media they consume..."></textarea>
-    </div>
-  </div>
-
-  <div class="worksheet">
-    <h3>Secondary Audience (optional)</h3>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Persona Name</label>
-        <input type="text" id="secondaryPersona" placeholder="e.g. 'Enterprise Eric'">
-      </div>
-      <div class="field-group">
-        <label>Age Range</label>
-        <input type="text" id="secondaryAge" placeholder="e.g. 35-55">
-      </div>
-    </div>
-    <div class="field-group">
-      <label>Key Differences from Primary</label>
-      <textarea id="secondaryDiff" placeholder="How does this audience differ in needs, behavior, or messaging?"></textarea>
-    </div>
-  </div>
-
-  <div class="tip-box">
-    <strong>Pro Tip:</strong> Use the STP model &mdash; <em>Segmentation, Targeting, Positioning</em> &mdash; to move from broad market data to laser-focused personas. Segment by demographics, then by psychographics (values, interests), then position your message for each.
-  </div>
+<div class="section-header">
+<div class="tag">Step 2</div>
+<h2>Target Audience &amp; Demographics</h2>
+<p>Define who you're reaching. Great marketing starts with deep understanding of the people you serve.</p>
 </div>
 
-<!-- ================================ GOALS ================================ -->
+<div class="worksheet">
+<h3>Primary Audience Persona</h3>
+<div class="two-col">
+<div class="field-group"><label>Persona Name / Label</label><input type="text" id="personaName" placeholder="e.g. 'Budget-Conscious Becky'"></div>
+<div class="field-group"><label>Age Range</label><input type="text" id="ageRange" placeholder="e.g. 28–42"></div>
+</div>
+<div class="three-col">
+<div class="field-group"><label>Gender</label><input type="text" id="gender" placeholder="e.g. All / Female / Male"></div>
+<div class="field-group"><label>Income Level</label><input type="text" id="income" placeholder="e.g. $50K–$90K"></div>
+<div class="field-group"><label>Education</label><input type="text" id="education" placeholder="e.g. College-educated"></div>
+</div>
+<div class="two-col">
+<div class="field-group"><label>Location / Geography</label><input type="text" id="location" placeholder="e.g. Urban, Pacific Northwest"></div>
+<div class="field-group"><label>Job Title / Role</label><input type="text" id="jobTitle" placeholder="e.g. Marketing Manager, Small Biz Owner"></div>
+</div>
+<div class="field-group"><label>Pain Points &amp; Needs</label><textarea id="painPoints" placeholder="What problems do they face? What are they looking for?"></textarea></div>
+<div class="field-group"><label>Values &amp; Motivations</label><textarea id="values" placeholder="What drives their decisions? What do they care about?"></textarea></div>
+<div class="field-group"><label>Where They Spend Time Online</label><textarea id="onlinePresence" placeholder="Platforms, communities, media they consume..."></textarea></div>
+</div>
+
+<div class="worksheet">
+<h3>Secondary Audience (optional)</h3>
+<div class="two-col">
+<div class="field-group"><label>Persona Name</label><input type="text" id="secondaryPersona" placeholder="e.g. 'Enterprise Eric'"></div>
+<div class="field-group"><label>Age Range</label><input type="text" id="secondaryAge" placeholder="e.g. 35–55"></div>
+</div>
+<div class="field-group"><label>Key Differences from Primary</label><textarea id="secondaryDiff" placeholder="How does this audience differ in needs, behavior, or messaging?"></textarea></div>
+</div>
+
+<div class="tip-box"><strong>Pro Tip:</strong> Use the STP model — <em>Segmentation, Targeting, Positioning</em> — to move from broad market data to laser-focused personas.</div>
+</div>
+
+<!-- ── GOALS ── -->
 <div class="section" id="goals">
-  <div class="section-header">
-    <div class="tag">Step 3</div>
-    <h2>Goals, Objectives & KPIs</h2>
-    <p>Set SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound) that tie marketing to business outcomes.</p>
-  </div>
-
-  <div class="worksheet">
-    <h3>Define Up to 4 SMART Goals</h3>
-    <div class="field-group">
-      <label>Goal 1</label>
-      <input type="text" id="goal1" placeholder="e.g. Increase qualified leads from website by 30% by Q3 2026">
-    </div>
-    <div class="field-group">
-      <label>Goal 2</label>
-      <input type="text" id="goal2" placeholder="e.g. Grow Instagram following to 10K in 6 months">
-    </div>
-    <div class="field-group">
-      <label>Goal 3</label>
-      <input type="text" id="goal3" placeholder="e.g. Achieve 20% email open rate improvement by end of year">
-    </div>
-    <div class="field-group">
-      <label>Goal 4</label>
-      <input type="text" id="goal4" placeholder="e.g. Launch 3 new market segments by Q4">
-    </div>
-  </div>
-
-  <div class="worksheet">
-    <h3>Key Performance Indicators (KPIs)</h3>
-    <table class="comparison-table">
-      <thead>
-        <tr>
-          <th>Category</th>
-          <th>KPI Examples</th>
-          <th>Your Target</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Awareness</strong></td>
-          <td>Website traffic, impressions, social reach, brand mentions</td>
-          <td><input type="text" id="kpiAwareness" class="table-input" placeholder="Target..."></td>
-        </tr>
-        <tr>
-          <td><strong>Engagement</strong></td>
-          <td>CTR, social interactions, time on site, bounce rate</td>
-          <td><input type="text" id="kpiEngagement" class="table-input" placeholder="Target..."></td>
-        </tr>
-        <tr>
-          <td><strong>Conversion</strong></td>
-          <td>Lead form fills, demo requests, sign-ups, purchases</td>
-          <td><input type="text" id="kpiConversion" class="table-input" placeholder="Target..."></td>
-        </tr>
-        <tr>
-          <td><strong>Retention</strong></td>
-          <td>Repeat purchases, NPS, churn rate, LTV</td>
-          <td><input type="text" id="kpiRetention" class="table-input" placeholder="Target..."></td>
-        </tr>
-        <tr>
-          <td><strong>Revenue</strong></td>
-          <td>CAC, ROAS, pipeline value, revenue per channel</td>
-          <td><input type="text" id="kpiRevenue" class="table-input" placeholder="Target..."></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="field-group" style="margin-top:1rem;">
-    <label>Estimated Annual Marketing Budget</label>
-    <input type="text" id="budget" placeholder="e.g. $120,000 or 7.5% of revenue">
-  </div>
+<div class="section-header">
+<div class="tag">Step 3</div>
+<h2>Goals, Objectives &amp; KPIs</h2>
+<p>Set SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound) that tie marketing to business outcomes.</p>
 </div>
 
-<!-- ================================ CHANNELS ================================ -->
+<div class="worksheet">
+<h3>Define Up to 4 SMART Goals</h3>
+<div class="field-group"><label>Goal 1</label><input type="text" id="goal1" placeholder="e.g. Increase qualified leads from website by 30% by Q3 2026"></div>
+<div class="field-group"><label>Goal 2</label><input type="text" id="goal2" placeholder="e.g. Grow Instagram following to 10K in 6 months"></div>
+<div class="field-group"><label>Goal 3</label><input type="text" id="goal3" placeholder="e.g. Achieve 20% email open rate improvement by end of year"></div>
+<div class="field-group"><label>Goal 4</label><input type="text" id="goal4" placeholder="e.g. Launch 3 new market segments by Q4"></div>
+</div>
+
+<div class="worksheet">
+<h3>Key Performance Indicators (KPIs)</h3>
+<table class="comparison-table">
+<thead><tr><th>Category</th><th>KPI Examples</th><th>Your Target</th></tr></thead>
+<tbody>
+<tr><td><strong>Awareness</strong></td><td>Website traffic, impressions, social reach, brand mentions</td><td><input type="text" id="kpiAwareness" class="table-input" placeholder="Target..."></td></tr>
+<tr><td><strong>Engagement</strong></td><td>CTR, social interactions, time on site, bounce rate</td><td><input type="text" id="kpiEngagement" class="table-input" placeholder="Target..."></td></tr>
+<tr><td><strong>Conversion</strong></td><td>Lead form fills, demo requests, sign-ups, purchases</td><td><input type="text" id="kpiConversion" class="table-input" placeholder="Target..."></td></tr>
+<tr><td><strong>Retention</strong></td><td>Repeat purchases, NPS, churn rate, LTV</td><td><input type="text" id="kpiRetention" class="table-input" placeholder="Target..."></td></tr>
+<tr><td><strong>Revenue</strong></td><td>CAC, ROAS, pipeline value, revenue per channel</td><td><input type="text" id="kpiRevenue" class="table-input" placeholder="Target..."></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="field-group" style="margin-top:1rem"><label>Estimated Annual Marketing Budget</label><input type="text" id="budget" placeholder="e.g. $120,000 or 7.5% of revenue"></div>
+</div>
+
+<!-- ── CHANNELS ── -->
 <div class="section" id="channels">
-  <div class="section-header">
-    <div class="tag">Step 4</div>
-    <h2>Marketing Channels & Platforms</h2>
-    <p>Choose the right channels based on where your audience lives and what aligns with your goals.</p>
-  </div>
-
-  <div class="card-grid">
-    <div class="card">
-      <div class="badge badge-channel">Social</div>
-      <h3>Social Media Platforms</h3>
-      <p><strong>Instagram</strong> &mdash; Visual storytelling, reels, younger demos (18-34). Best for B2C, lifestyle, D2C brands.</p>
-      <p style="margin-top:0.5rem"><strong>LinkedIn</strong> &mdash; B2B thought leadership, recruiting, professional audiences. Organic reach still strong.</p>
-      <p style="margin-top:0.5rem"><strong>TikTok</strong> &mdash; Short-form video, Gen Z/Millennial reach. High organic potential, fast trend cycles.</p>
-      <p style="margin-top:0.5rem"><strong>Facebook</strong> &mdash; Broadest demo range, strong for local/community and paid ads. Groups still valuable.</p>
-      <p style="margin-top:0.5rem"><strong>YouTube</strong> &mdash; Long-form content, tutorials, SEO-friendly. Second largest search engine.</p>
-      <p style="margin-top:0.5rem"><strong>X (Twitter)</strong> &mdash; Real-time conversation, news, B2B and media industries.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-channel">Owned</div>
-      <h3>Owned Channels</h3>
-      <p><strong>Email Marketing</strong> &mdash; Highest ROI channel ($36-$42 per $1 spent). Newsletters, drip campaigns, segmentation.</p>
-      <p style="margin-top:0.5rem"><strong>Website / Blog</strong> &mdash; SEO hub, content marketing, conversion funnels. Your home base.</p>
-      <p style="margin-top:0.5rem"><strong>Podcast</strong> &mdash; Deep audience engagement, thought leadership. Growing medium.</p>
-      <p style="margin-top:0.5rem"><strong>SMS / Push</strong> &mdash; High open rates (98%+). Best for promotions, reminders, time-sensitive offers.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-channel">Paid</div>
-      <h3>Paid Channels</h3>
-      <p><strong>Google Ads (Search/Display)</strong> &mdash; Intent-based targeting, high conversion for bottom-funnel. Essential for most businesses.</p>
-      <p style="margin-top:0.5rem"><strong>Meta Ads (FB/IG)</strong> &mdash; Advanced targeting, retargeting. Strong for awareness and conversion.</p>
-      <p style="margin-top:0.5rem"><strong>LinkedIn Ads</strong> &mdash; Higher CPM but precise B2B targeting by title, company, industry.</p>
-      <p style="margin-top:0.5rem"><strong>Influencer / Creator</strong> &mdash; Authentic reach, micro-influencers (1K-50K) often outperform mega-influencers on engagement.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-channel">Emerging</div>
-      <h3>Emerging & Niche</h3>
-      <p><strong>AI-Optimized Search (AEO/GEO)</strong> &mdash; Optimize for AI-generated answers and zero-click results.</p>
-      <p style="margin-top:0.5rem"><strong>Voice Search</strong> &mdash; Conversational, local-intent queries growing via smart speakers.</p>
-      <p style="margin-top:0.5rem"><strong>Community / Reddit</strong> &mdash; Authentic engagement, niche audiences, underpriced attention.</p>
-      <p style="margin-top:0.5rem"><strong>Connected TV / Streaming Ads</strong> &mdash; Programmatic video ads reaching cord-cutters.</p>
-    </div>
-  </div>
-
-  <div class="worksheet" style="margin-top:1.5rem;">
-    <h3>Your Channel Selection</h3>
-    <div class="field-group">
-      <label>Primary Channels (2-3 you'll focus on most)</label>
-      <textarea id="primaryChannels" placeholder="e.g. Email, Instagram, Google Search Ads"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Secondary / Experimental Channels</label>
-      <textarea id="secondaryChannels" placeholder="e.g. TikTok, LinkedIn organic, podcast sponsorships"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Rationale &mdash; Why These Channels?</label>
-      <textarea id="channelRationale" placeholder="How do these channels connect to where your audience is and what your goals require?"></textarea>
-    </div>
-  </div>
+<div class="section-header">
+<div class="tag">Step 4</div>
+<h2>Marketing Channels &amp; Platforms</h2>
+<p>Choose the right channels based on where your audience lives and what aligns with your goals.</p>
 </div>
 
-<!-- ================================ STRATEGY ================================ -->
+<div class="card-grid">
+<div class="card"><div class="badge badge-channel">Social</div><h3>Social Media Platforms</h3>
+<p><strong>Instagram</strong> — Visual storytelling, reels, younger demos (18–34). Best for B2C, lifestyle, D2C brands.</p>
+<p style="margin-top:0.5rem"><strong>LinkedIn</strong> — B2B thought leadership, recruiting, professional audiences.</p>
+<p style="margin-top:0.5rem"><strong>TikTok</strong> — Short-form video, Gen Z/Millennial reach. High organic potential.</p>
+<p style="margin-top:0.5rem"><strong>Facebook</strong> — Broadest demo range, strong for local/community and paid ads.</p>
+<p style="margin-top:0.5rem"><strong>YouTube</strong> — Long-form content, tutorials, SEO-friendly. Second largest search engine.</p>
+<p style="margin-top:0.5rem"><strong>X (Twitter)</strong> — Real-time conversation, news, B2B and media industries.</p></div>
+
+<div class="card"><div class="badge badge-channel">Owned</div><h3>Owned Channels</h3>
+<p><strong>Email Marketing</strong> — Highest ROI channel ($36–$42 per $1 spent). Newsletters, drip campaigns.</p>
+<p style="margin-top:0.5rem"><strong>Website / Blog</strong> — SEO hub, content marketing, conversion funnels. Your home base.</p>
+<p style="margin-top:0.5rem"><strong>Podcast</strong> — Deep audience engagement, thought leadership. Growing medium.</p>
+<p style="margin-top:0.5rem"><strong>SMS / Push</strong> — High open rates (98%+). Best for promotions, reminders.</p></div>
+
+<div class="card"><div class="badge badge-channel">Paid</div><h3>Paid Channels</h3>
+<p><strong>Google Ads (Search/Display)</strong> — Intent-based targeting, high conversion for bottom-funnel.</p>
+<p style="margin-top:0.5rem"><strong>Meta Ads (FB/IG)</strong> — Advanced targeting, retargeting. Strong for awareness and conversion.</p>
+<p style="margin-top:0.5rem"><strong>LinkedIn Ads</strong> — Higher CPM but precise B2B targeting by title, company, industry.</p>
+<p style="margin-top:0.5rem"><strong>Influencer / Creator</strong> — Authentic reach, micro-influencers often outperform on engagement.</p></div>
+
+<div class="card"><div class="badge badge-channel">Emerging</div><h3>Emerging &amp; Niche</h3>
+<p><strong>AI-Optimized Search (AEO/GEO)</strong> — Optimize for AI-generated answers and zero-click results.</p>
+<p style="margin-top:0.5rem"><strong>Voice Search</strong> — Conversational, local-intent queries growing via smart speakers.</p>
+<p style="margin-top:0.5rem"><strong>Community / Reddit</strong> — Authentic engagement, niche audiences, underpriced attention.</p>
+<p style="margin-top:0.5rem"><strong>Connected TV / Streaming Ads</strong> — Programmatic video ads reaching cord-cutters.</p></div>
+</div>
+
+<div class="worksheet" style="margin-top:1.5rem">
+<h3>Your Channel Selection</h3>
+<div class="field-group"><label>Primary Channels (2–3 you'll focus on most)</label><textarea id="primaryChannels" placeholder="e.g. Email, Instagram, Google Search Ads"></textarea></div>
+<div class="field-group"><label>Secondary / Experimental Channels</label><textarea id="secondaryChannels" placeholder="e.g. TikTok, LinkedIn organic, podcast sponsorships"></textarea></div>
+<div class="field-group"><label>Rationale — Why These Channels?</label><textarea id="channelRationale" placeholder="How do these channels connect to where your audience is and what your goals require?"></textarea></div>
+</div>
+</div>
+
+<!-- ── STRATEGY ── -->
 <div class="section" id="strategy">
-  <div class="section-header">
-    <div class="tag">Step 5</div>
-    <h2>Strategy & Tactics</h2>
-    <p>Choose strategic approaches and the tactical mix that will drive your goals forward.</p>
-  </div>
-
-  <div class="card-grid">
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Content Marketing</h3>
-      <p>Create valuable, relevant content to attract and retain a defined audience. Blog posts, guides, video, infographics. Build authority and fuel SEO.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Inbound Marketing</h3>
-      <p>Pull prospects in with helpful content at each funnel stage. Lead magnets &rarr; nurture sequences &rarr; conversion. HubSpot's flywheel model.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Account-Based Marketing</h3>
-      <p>Target specific high-value accounts with personalized campaigns. Ideal for B2B with long sales cycles and high deal values.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Community-Led Growth</h3>
-      <p>Build engaged communities around your brand. User groups, forums, events, ambassador programs. Drives retention and organic advocacy.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Performance Marketing</h3>
-      <p>Data-driven, conversion-focused paid campaigns. Optimize for ROAS, CPA, and measurable outcomes. A/B testing is core.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Brand Building</h3>
-      <p>Long-term investment in awareness, positioning, and emotional connection. Storytelling, PR, sponsorships. Drives pricing power and loyalty.</p>
-    </div>
-  </div>
-
-  <div class="worksheet" style="margin-top:1.5rem;">
-    <h3>Your Strategic Mix</h3>
-    <div class="field-group">
-      <label>Primary Strategy</label>
-      <textarea id="primaryStrategy" placeholder="Which 1-2 strategic approaches will anchor your plan?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Core Message / Positioning Statement</label>
-      <textarea id="positioning" placeholder="For [target audience] who need [need], [Brand] is the [category] that [key benefit] because [reason to believe]."></textarea>
-    </div>
-    <div class="field-group">
-      <label>Content Pillars (3-5 themes)</label>
-      <textarea id="contentPillars" placeholder="e.g. 1) Product education  2) Customer stories  3) Industry insights  4) Behind the scenes"></textarea>
-    </div>
-  </div>
+<div class="section-header">
+<div class="tag">Step 5</div>
+<h2>Strategy &amp; Tactics</h2>
+<p>Choose strategic approaches and the tactical mix that will drive your goals forward.</p>
 </div>
 
-<!-- ================================ ACTION PLAN ================================ -->
+<div class="card-grid">
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Content Marketing</h3><p>Create valuable, relevant content to attract and retain a defined audience. Blog posts, guides, video, infographics.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Inbound Marketing</h3><p>Pull prospects in with helpful content at each funnel stage. Lead magnets → nurture sequences → conversion.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Account-Based Marketing</h3><p>Target specific high-value accounts with personalized campaigns. Ideal for B2B with long sales cycles.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Community-Led Growth</h3><p>Build engaged communities around your brand. User groups, forums, events, ambassador programs.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Performance Marketing</h3><p>Data-driven, conversion-focused paid campaigns. Optimize for ROAS, CPA, and measurable outcomes.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Brand Building</h3><p>Long-term investment in awareness, positioning, and emotional connection. Storytelling, PR, sponsorships.</p></div>
+</div>
+
+<div class="worksheet" style="margin-top:1.5rem">
+<h3>Your Strategic Mix</h3>
+<div class="field-group"><label>Primary Strategy</label><textarea id="primaryStrategy" placeholder="Which 1–2 strategic approaches will anchor your plan?"></textarea></div>
+<div class="field-group"><label>Core Message / Positioning Statement</label><textarea id="positioning" placeholder="For [target audience] who need [need], [Brand] is the [category] that [key benefit] because [reason to believe]."></textarea></div>
+<div class="field-group"><label>Content Pillars (3–5 themes)</label><textarea id="contentPillars" placeholder="e.g. 1) Product education  2) Customer stories  3) Industry insights  4) Behind the scenes"></textarea></div>
+</div>
+</div>
+
+<!-- ── ACTION PLAN ── -->
 <div class="section" id="action">
-  <div class="section-header">
-    <div class="tag">Step 6</div>
-    <h2>Course of Action & Execution</h2>
-    <p>Turn strategy into a concrete, time-bound action plan your team can execute against.</p>
-  </div>
-
-  <div class="worksheet">
-    <h3>90-Day Priority Actions</h3>
-    <p style="font-size:0.85rem;color:var(--warm-gray);margin-bottom:1rem;">Check off items as your team completes them. Start with quick wins, then build momentum.</p>
-    <div class="progress-bar"><div class="fill" id="progressFill" style="width:0%"></div></div>
-    <p style="font-size:0.78rem;color:var(--warm-gray);margin-bottom:1rem;" id="progressText">0 of 12 completed</p>
-
-    <ul class="checklist" id="checklist">
-      <li><input type="checkbox"><span><strong>Week 1-2:</strong> Complete audience persona worksheets (Audience tab)</span></li>
-      <li><input type="checkbox"><span><strong>Week 1-2:</strong> Finalize SWOT analysis and competitive audit</span></li>
-      <li><input type="checkbox"><span><strong>Week 2-3:</strong> Set SMART goals and assign KPI owners</span></li>
-      <li><input type="checkbox"><span><strong>Week 3:</strong> Select primary and secondary channels</span></li>
-      <li><input type="checkbox"><span><strong>Week 3-4:</strong> Develop positioning statement and content pillars</span></li>
-      <li><input type="checkbox"><span><strong>Week 4:</strong> Build editorial / content calendar (30-60-90 days)</span></li>
-      <li><input type="checkbox"><span><strong>Week 4-5:</strong> Set up analytics and tracking (GA4, UTMs, dashboards)</span></li>
-      <li><input type="checkbox"><span><strong>Week 5-6:</strong> Launch first campaign or content series</span></li>
-      <li><input type="checkbox"><span><strong>Week 6-8:</strong> Run initial paid tests (small budget, A/B creative)</span></li>
-      <li><input type="checkbox"><span><strong>Week 8:</strong> First performance review &mdash; analyze early data</span></li>
-      <li><input type="checkbox"><span><strong>Week 9-11:</strong> Optimize based on learnings &mdash; double down on winners</span></li>
-      <li><input type="checkbox"><span><strong>Week 12:</strong> Full 90-day retrospective and plan next quarter</span></li>
-    </ul>
-  </div>
-
-  <div class="worksheet">
-    <h3>Team Responsibilities</h3>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Strategy Lead</label>
-        <input type="text" id="strategyLead" placeholder="Name / Role">
-      </div>
-      <div class="field-group">
-        <label>Content Creator(s)</label>
-        <input type="text" id="contentCreators" placeholder="Name(s) / Role(s)">
-      </div>
-    </div>
-    <div class="two-col">
-      <div class="field-group">
-        <label>Paid Media / Ads</label>
-        <input type="text" id="paidMedia" placeholder="Name / Role or Agency">
-      </div>
-      <div class="field-group">
-        <label>Analytics / Reporting</label>
-        <input type="text" id="analytics" placeholder="Name / Role">
-      </div>
-    </div>
-  </div>
-
-  <div class="worksheet">
-    <h3>Measurement & Review Cadence</h3>
-    <div class="field-group">
-      <label>Weekly Check-ins</label>
-      <textarea id="weeklyCheckins" placeholder="What metrics do you review weekly? Who attends?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Monthly Deep Dives</label>
-      <textarea id="monthlyDives" placeholder="What do you analyze monthly? What gets reported to leadership?"></textarea>
-    </div>
-    <div class="field-group">
-      <label>Quarterly Reviews</label>
-      <textarea id="quarterlyReviews" placeholder="How do you evaluate strategy effectiveness and adjust course?"></textarea>
-    </div>
-  </div>
+<div class="section-header">
+<div class="tag">Step 6</div>
+<h2>Course of Action &amp; Execution</h2>
+<p>Turn strategy into a concrete, time-bound action plan your team can execute against.</p>
 </div>
 
-<!-- ================================ RESOURCES ================================ -->
+<div class="worksheet">
+<h3>90-Day Priority Actions</h3>
+<p style="font-size:0.85rem;color:var(--warm-gray);margin-bottom:1rem">Check off items as your team completes them. Start with quick wins, then build momentum.</p>
+<div class="progress-bar"><div class="fill" id="progressFill" style="width:0%"></div></div>
+<p style="font-size:0.78rem;color:var(--warm-gray);margin-bottom:1rem" id="progressText">0 of 12 completed</p>
+<ul class="checklist" id="checklist">
+<li><input type="checkbox"><span><strong>Week 1–2:</strong> Complete audience persona worksheets (Audience tab)</span></li>
+<li><input type="checkbox"><span><strong>Week 1–2:</strong> Finalize SWOT analysis and competitive audit</span></li>
+<li><input type="checkbox"><span><strong>Week 2–3:</strong> Set SMART goals and assign KPI owners</span></li>
+<li><input type="checkbox"><span><strong>Week 3:</strong> Select primary and secondary channels</span></li>
+<li><input type="checkbox"><span><strong>Week 3–4:</strong> Develop positioning statement and content pillars</span></li>
+<li><input type="checkbox"><span><strong>Week 4:</strong> Build editorial / content calendar (30-60-90 days)</span></li>
+<li><input type="checkbox"><span><strong>Week 4–5:</strong> Set up analytics and tracking (GA4, UTMs, dashboards)</span></li>
+<li><input type="checkbox"><span><strong>Week 5–6:</strong> Launch first campaign or content series</span></li>
+<li><input type="checkbox"><span><strong>Week 6–8:</strong> Run initial paid tests (small budget, A/B creative)</span></li>
+<li><input type="checkbox"><span><strong>Week 8:</strong> First performance review — analyze early data</span></li>
+<li><input type="checkbox"><span><strong>Week 9–11:</strong> Optimize based on learnings — double down on winners</span></li>
+<li><input type="checkbox"><span><strong>Week 12:</strong> Full 90-day retrospective and plan next quarter</span></li>
+</ul>
+</div>
+
+<div class="worksheet">
+<h3>Team Responsibilities</h3>
+<div class="two-col">
+<div class="field-group"><label>Strategy Lead</label><input type="text" id="strategyLead" placeholder="Name / Role"></div>
+<div class="field-group"><label>Content Creator(s)</label><input type="text" id="contentCreators" placeholder="Name(s) / Role(s)"></div>
+</div>
+<div class="two-col">
+<div class="field-group"><label>Paid Media / Ads</label><input type="text" id="paidMedia" placeholder="Name / Role or Agency"></div>
+<div class="field-group"><label>Analytics / Reporting</label><input type="text" id="analytics" placeholder="Name / Role"></div>
+</div>
+</div>
+
+<div class="worksheet">
+<h3>Measurement &amp; Review Cadence</h3>
+<div class="field-group"><label>Weekly Check-ins</label><textarea id="weeklyCheckins" placeholder="What metrics do you review weekly? Who attends?"></textarea></div>
+<div class="field-group"><label>Monthly Deep Dives</label><textarea id="monthlyDives" placeholder="What do you analyze monthly? What gets reported to leadership?"></textarea></div>
+<div class="field-group"><label>Quarterly Reviews</label><textarea id="quarterlyReviews" placeholder="How do you evaluate strategy effectiveness and adjust course?"></textarea></div>
+</div>
+</div>
+
+<!-- ── RESOURCES ── -->
 <div class="section" id="resources">
-  <div class="section-header">
-    <div class="tag">Reference</div>
-    <h2>Frameworks & Resources</h2>
-    <p>Quick-reference guides to the most effective marketing planning frameworks and where to learn more.</p>
-  </div>
+<div class="section-header">
+<div class="tag">Reference</div>
+<h2>Frameworks &amp; Resources</h2>
+<p>Quick-reference guides to the most effective marketing planning frameworks and where to learn more.</p>
+</div>
 
-  <div class="card-grid">
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>SOSTAC</h3>
-      <p>Situation &rarr; Objectives &rarr; Strategy &rarr; Tactics &rarr; Action &rarr; Control. The most widely used planning model. Great as a backbone for any marketing plan.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>STP Model</h3>
-      <p>Segmentation &rarr; Targeting &rarr; Positioning. Helps you move from broad market to focused personas with tailored messaging.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>7Ps Marketing Mix</h3>
-      <p>Product, Price, Place, Promotion, People, Process, Physical Evidence. Tactical blueprint for go-to-market execution.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>RACE Planning</h3>
-      <p>Reach &rarr; Act &rarr; Convert &rarr; Engage. Digital-first framework from Smart Insights for omnichannel marketing.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>GSTIC</h3>
-      <p>Goals &rarr; Strategy &rarr; Tactics &rarr; Implementation &rarr; Controls. Emphasizes alignment before execution to prevent wasted spend.</p>
-    </div>
-    <div class="card">
-      <div class="badge badge-framework">Framework</div>
-      <h3>Porter's Five Forces</h3>
-      <p>Analyze competitive intensity: rivalry, new entrants, substitutes, buyer power, supplier power. Essential for market analysis.</p>
-    </div>
-  </div>
+<div class="card-grid">
+<div class="card"><div class="badge badge-framework">Framework</div><h3>SOSTAC</h3><p>Situation → Objectives → Strategy → Tactics → Action → Control. The most widely used planning model.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>STP Model</h3><p>Segmentation → Targeting → Positioning. Move from broad market to focused personas with tailored messaging.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>7Ps Marketing Mix</h3><p>Product, Price, Place, Promotion, People, Process, Physical Evidence. Tactical blueprint for go-to-market.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>RACE Planning</h3><p>Reach → Act → Convert → Engage. Digital-first framework from Smart Insights for omnichannel marketing.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>GSTIC</h3><p>Goals → Strategy → Tactics → Implementation → Controls. Emphasizes alignment before execution.</p></div>
+<div class="card"><div class="badge badge-framework">Framework</div><h3>Porter's Five Forces</h3><p>Analyze competitive intensity: rivalry, new entrants, substitutes, buyer power, supplier power.</p></div>
+</div>
 
-  <div class="worksheet" style="margin-top:1.5rem;">
-    <h3>Recommended Free Resources</h3>
-    <table class="comparison-table">
-      <thead>
-        <tr><th>Resource</th><th>What It Offers</th><th>Best For</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>HubSpot Marketing Plan Generator</td><td>Free template, guided wizard, CRM integration</td><td>Inbound / B2B teams</td></tr>
-        <tr><td>Smartsheet Templates</td><td>Excel/Sheets-based plan templates, calendars</td><td>Teams wanting spreadsheet-based planning</td></tr>
-        <tr><td>Smart Insights RACE Template</td><td>90-day digital marketing planning template</td><td>Digital-first marketers</td></tr>
-        <tr><td>Miro Strategy Templates</td><td>Visual collaboration boards for audience, funnel, 4Ps</td><td>Remote teams, visual thinkers</td></tr>
-        <tr><td>Google Analytics 4 Academy</td><td>Free courses on setting up analytics and tracking</td><td>Anyone needing measurement skills</td></tr>
-        <tr><td>Canva Marketing Kit</td><td>Templates for social, presentations, brand kits</td><td>Small teams without designers</td></tr>
-      </tbody>
-    </table>
-  </div>
+<div class="worksheet" style="margin-top:1.5rem">
+<h3>Recommended Free Resources</h3>
+<table class="comparison-table">
+<thead><tr><th>Resource</th><th>What It Offers</th><th>Best For</th></tr></thead>
+<tbody>
+<tr><td>HubSpot Marketing Plan Generator</td><td>Free template, guided wizard, CRM integration</td><td>Inbound / B2B teams</td></tr>
+<tr><td>Smartsheet Templates</td><td>Excel/Sheets-based plan templates, calendars</td><td>Spreadsheet-based planning</td></tr>
+<tr><td>Smart Insights RACE Template</td><td>90-day digital marketing planning template</td><td>Digital-first marketers</td></tr>
+<tr><td>Miro Strategy Templates</td><td>Visual collaboration boards for audience, funnel, 4Ps</td><td>Remote teams, visual thinkers</td></tr>
+<tr><td>Google Analytics 4 Academy</td><td>Free courses on setting up analytics and tracking</td><td>Measurement skills</td></tr>
+<tr><td>Canva Marketing Kit</td><td>Templates for social, presentations, brand kits</td><td>Small teams without designers</td></tr>
+</tbody>
+</table>
+</div>
 
-  <div class="tip-box">
-    <strong>Next Step:</strong> Once your team fills out this planner, export your plan using the buttons below to generate a shareable document.
-  </div>
+<div class="tip-box"><strong>Next Step:</strong> Once your team fills out this planner, export your plan using the buttons below to generate a shareable document.</div>
 
-  <div class="export-actions">
-    <button class="btn btn-primary" id="exportJSON">Save Plan (JSON)</button>
-    <button class="btn btn-outline" id="loadJSON">Load Saved Plan</button>
-    <button class="btn btn-outline" id="exportPrint">Print / PDF</button>
-    <button class="btn btn-outline" id="clearAll">Clear All Fields</button>
-  </div>
-  <input type="file" id="fileInput" accept=".json" style="display:none;">
+<div class="export-actions">
+<button class="btn btn-primary" id="exportJSON">Save Plan (JSON)</button>
+<button class="btn btn-outline" id="loadJSON">Load Saved Plan</button>
+<button class="btn btn-outline" id="exportPrint">Print / PDF</button>
+<button class="btn btn-outline" id="clearAll">Clear All Fields</button>
+</div>
+<input type="file" id="fileInput" accept=".json" style="display:none">
 </div>
 
 </main>
+<footer>Marketing Strategy Planner — Built for your team's planning sessions.</footer>
 
-<footer>
-  Marketing Strategy Planner &mdash; Built for your team's planning sessions.
-</footer>
-
+</div>
 <script src="js/app.js"></script>
 </body>
 </html>
